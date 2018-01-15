@@ -5,7 +5,7 @@ Loop all Entity on the map once, get the relevant props and save in a file.
 ### ConVar 
 * **sm_tf2sb_ss_version** PLUGIN_VERSION
 * **sm_tf2sb_ss_cooldownsec** 2 (1 - 50) Set CoolDown seconds to prevent flooding.
-* **sm_tf2sb_ss_storeslots** 4 (1 - 50) How many slots for client to save
+* **sm_tf2sb_ss_storeslots** 4 (1 - 50) Number of slots for client to save
 * **sm_tf2sb_ss_loadmode** 1 1 = Load instantly, 2 = Load Props by Timer (Slower but less lag?)
 * **sm_tf2sb_ss_loadsec** 0.01 (0.01 - 1.00) Load Props/Sec (Work on sm_tf2sb_ss_loadmode 2 only)
 * **sm_tf2sb_ss_loadprops** 3 (1 - 60) Load Sec/Props (Work on sm_tf2sb_ss_loadmode 2 only)
@@ -14,5 +14,5 @@ Loop all Entity on the map once, get the relevant props and save in a file.
 ***
 ### Commands
 * **sm_ss** Open SaveSystem menu
-* **sm_ssload** Usage: sm_ssload <targetname|steamid64> <slot>
+* **sm_ssload** Usage: sm_ssload <targetname|steamid64> (slot)
 ***
