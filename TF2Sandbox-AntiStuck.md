@@ -10,5 +10,6 @@ Video: https://www.youtube.com/watch?v=7BxujPoDL3o&t
 * **sm_tf2sb_antistuck** **1** Enable the AntiStuck System?
 
 *Remark: The Lag problem was fix on 17/12/2017.
+***
 
 
