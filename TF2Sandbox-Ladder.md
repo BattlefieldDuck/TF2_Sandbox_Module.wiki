@@ -10,3 +10,4 @@ When player touching the ladder, the player will stick to the ladder climb up an
 * **sm_ladder** Spawn a ladder where player is pointing at
 
 *Remark: Ladder will also work when spawning it from spawn list.
+***
