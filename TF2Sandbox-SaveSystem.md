@@ -2,6 +2,11 @@
 ### How does it work?
 Loop all Entity on the map once, get the relevant props and save in a file.
 ***
+### Feature
+* When player dissconnect, server will cache the props until player reconnect.
+* Player can load, save, delete their data slots.
+* Player can load other's projects
+***
 ### ConVar 
 * **sm_tf2sb_ss_version** PLUGIN_VERSION
 * **sm_tf2sb_ss_cooldownsec** 2 (1 - 50) Set CoolDown seconds to prevent flooding.
